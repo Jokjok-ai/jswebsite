@@ -635,7 +635,7 @@
         </div>
         <div class="text-center">
           <a
-            href="ai.html"
+            href="ai.html" id="legacy-chatbot-link"
             class="px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white font-semibold text-xl rounded-full shadow-xl hover:from-purple-700 hover:to-pink-700 transition-all duration-300 transform hover:-translate-y-1"
           >
             Chatbot
@@ -761,5 +761,22 @@
         </a>
       </div>
     </div>
-  </body>
+  <dialog id="paida" aria-labelledby="paida-title" class="bg-gray-800 text-gray-100 rounded-xl p-6 w-11/12 max-w-md border border-purple-500 shadow-2xl" style="margin:auto;max-height:90vh;overflow:auto">
+<h2 id="paida-title" class="text-2xl font-bold mb-4">Pemberitahuan Chatbot</h2>
+<p class="mb-4">Fitur chatbot ini sudah tidak dikembangkan lagi sejak 2024. Silakan mencoba PAIDA (Private AI Dashboard &amp; Agent), aplikasi AI terbaru karya Joko Susanto.</p>
+<a class="block text-center bg-purple-600 rounded-lg p-3 mb-3 font-semibold" href="https://phase-01-foundation-paida-private.susantojoko809.workers.dev/login" target="_blank" rel="noopener noreferrer">Coba AI PAIDA</a>
+<a class="block text-center border border-gray-500 rounded-lg p-3 mb-3" href="ai.html">Lanjutkan ke Chatbot Lama</a>
+<form method="dialog"><button class="w-full p-2 text-gray-300">Tutup</button></form>
+</dialog>
+<style>#paida::backdrop{background:rgba(0,0,0,.75)}</style>
+<script>
+(function(){
+ const modal=document.getElementById('paida');
+ const trigger=document.getElementById('legacy-chatbot-link');
+ trigger.addEventListener('click',function(e){if(typeof modal.showModal==='function'){e.preventDefault();modal.showModal();}});
+ function openFromHash(){if(location.hash==='#paida'&&!modal.open&&typeof modal.showModal==='function')modal.showModal();}
+ window.addEventListener('hashchange',openFromHash);openFromHash();
+})();
+</script>
+</body>
 </html>
