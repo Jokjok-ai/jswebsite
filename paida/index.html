@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ringkasan PAIDA, asisten pengembangan dan ruang kerja proyek karya Joko Susanto.">
+  <title>PAIDA | Portofolio Joko Susanto</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 100%/1.6 system-ui, sans-serif;
+      color: #f5f3ff;
+      background: #121025;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: clamp(1.25rem, 5vw, 4rem);
+      background: radial-gradient(ellipse at top right, #2b1d4b, transparent 60%), #121025;
+    }
+    main {
+      width: min(100%, 36rem);
+      padding: clamp(1.5rem, 6vw, 3.5rem);
+      border: 1px solid #675382;
+      border-radius: 1rem;
+      background: #1a1631;
+    }
+    h1 {
+      font-size: clamp(2.75rem, 9vw, 4.5rem);
+      line-height: 1;
+      margin: 0 0 1rem;
+      letter-spacing: -.04em;
+    }
+    p { margin: 0 0 1.25rem; color: #d8cde9; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .75rem 1.25rem;
+      margin-top: 1.75rem;
+    }
+    a {
+      color: #e5d6ff;
+      text-underline-offset: .2em;
+    }
+    a:focus-visible { outline: 2px solid #f8dbff; outline-offset: 4px; }
+    .primary {
+      display: inline-block;
+      padding: .65rem 1.15rem;
+      border-radius: .55rem;
+      background: #dcc4fc;
+      color: #1a1631;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .primary:hover { background: #f0dcff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>PAIDA</h1>
+    <p>Asisten pengembangan berbasis AI karya Joko Susanto. PAIDA membantu mengelola tugas, mencari pengetahuan proyek, dan menjalankan otomatisasi dari satu ruang kerja.</p>
+    <p>Demo Guest menampilkan portofolio publik.</p>
+    <div class="actions">
+      <a class="primary" href="https://phase-01-foundation-paida-private.susantojoko809.workers.dev/login">Buka Demo PAIDA</a>
+      <a href="../">Kembali ke portofolio</a>
+    </div>
+  </main>
+</body>
+</html>
